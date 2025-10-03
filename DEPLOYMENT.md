@@ -19,9 +19,14 @@
    - Set environment variables in Vercel dashboard
 
 3. **Set Environment Variables in Vercel:**
-   - `PAYPAL_CLIENT_ID` = `AVl3gZjxWwuaxlbMM2JYcoUstab4Tqlow59EyEEyGBpoqh24FQdgowzWqZb1MeHjb8dr0qzwx_zgbyRU`
-   - `PAYPAL_CLIENT_SECRET` = `EDuTUwW3VO2SEByeT-D8RSLwInJ-lz6IsVHmdOVdVsiDCbBeDgWc_TG0tubnL78GSWDOYxc8VUblUn7d`
-   - `PAYPAL_ENVIRONMENT` = `sandbox`
+   - Go to your project dashboard in Vercel
+   - Click on "Settings" tab
+   - Click on "Environment Variables" in the sidebar
+   - Add these variables:
+     - `PAYPAL_CLIENT_ID` = `AVl3gZjxWwuaxlbMM2JYcoUstab4Tqlow59EyEEyGBpoqh24FQdgowzWqZb1MeHjb8dr0qzwx_zgbyRU`
+     - `PAYPAL_CLIENT_SECRET` = `EDuTUwW3VO2SEByeT-D8RSLwInJ-lz6IsVHmdOVdVsiDCbBeDgWc_TG0tubnL78GSWDOYxc8VUblUn7d`
+     - `PAYPAL_ENVIRONMENT` = `sandbox`
+   - Make sure to set them for "Production", "Preview", and "Development" environments
 
 4. **Deploy:**
    - Vercel will automatically deploy

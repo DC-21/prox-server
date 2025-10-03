@@ -4,10 +4,5 @@
     "api/paypal-token-exchange.js": {
       "runtime": "nodejs18.x"
     }
-  },
-  "env": {
-    "PAYPAL_CLIENT_ID": "@paypal_client_id",
-    "PAYPAL_CLIENT_SECRET": "@paypal_client_secret",
-    "PAYPAL_ENVIRONMENT": "@paypal_environment"
   }
 }
